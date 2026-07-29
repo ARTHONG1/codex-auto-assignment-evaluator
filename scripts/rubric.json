@@ -1,0 +1,30 @@
+{
+  "title": "기본 과제 평가 루브릭",
+  "max_total_score": 100,
+  "criteria": [
+    {
+      "id": "completeness",
+      "name": "과제 완수도",
+      "max_score": 30,
+      "description": "요구사항 및 문항을 빠짐없이 해결했는가"
+    },
+    {
+      "id": "accuracy",
+      "name": "내용 정확성",
+      "max_score": 30,
+      "description": "개념 이해 및 답변 내용이 정확한가"
+    },
+    {
+      "id": "logic",
+      "name": "논리성 및 문제해결력",
+      "max_score": 25,
+      "description": "풀이 과정이나 논증이 체계적인가"
+    },
+    {
+      "id": "formatting",
+      "name": "가독성 및 완성도",
+      "max_score": 15,
+      "description": "서식 정돈 및 성실성이 우수한가"
+    }
+  ]
+}

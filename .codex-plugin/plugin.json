@@ -1,0 +1,10 @@
+{
+  "name": "codex-assignment-evaluator",
+  "version": "1.0.0",
+  "description": "Multi-format assignment evaluation plugin with Excel (.xlsx) and PDF (.pdf) report generation without external API keys",
+  "author": "ARTHONG1",
+  "category": "Education",
+  "license": "MIT",
+  "homepage": "https://github.com/ARTHONG1/codex-auto-assignment-evaluator",
+  "repository": "https://github.com/ARTHONG1/codex-auto-assignment-evaluator"
+}

@@ -1,0 +1,10 @@
+{
+  "title": "독후감 및 서술형 과제 루브릭",
+  "max_total_score": 100,
+  "criteria": [
+    {"id": "understanding", "name": "주제 및 본문 이해도", "max_score": 30, "description": "원문의 핵심 주제와 맥락을 깊이 있게 이해했는가"},
+    {"id": "logic", "name": "논리적 전개 및 구성", "max_score": 30, "description": "서론-본론-결론의 구색이 갖추어져 있고 논증이 체계적인가"},
+    {"id": "expression", "name": "표현력 및 문장력", "max_score": 25, "description": "어휘 선택이 풍부하고 맞춤법 및 문법이 올바른가"},
+    {"id": "creativity", "name": "독창성 및 자기 성찰", "max_score": 15, "description": "자신만의 주관이나 창의적인 느낀점이 명확히 포함되었는가"}
+  ]
+}

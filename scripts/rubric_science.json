@@ -1,0 +1,10 @@
+{
+  "title": "과학 탐구 및 실험 보고서 루브릭",
+  "max_total_score": 100,
+  "criteria": [
+    {"id": "hypothesis", "name": "탐구 설계 및 가설 설정", "max_score": 30, "description": "탐구 목적이 명확하고 가설 및 변인 통제가 타당한가"},
+    {"id": "data_analysis", "name": "데이터 수집 및 분석", "max_score": 30, "description": "실험 데이터, 표, 그래프가 정확하게 정돈되었는가"},
+    {"id": "conclusion", "name": "결론 도출 및 과학적 논증", "max_score": 25, "description": "데이터로부터 과학적 원리에 기반한 타당한 결론을 도출했는가"},
+    {"id": "formatting", "name": "보고서 형식 및 가독성", "max_score": 15, "description": "실험 보고서의 표준 서식을 성실히 준수했는가"}
+  ]
+}
